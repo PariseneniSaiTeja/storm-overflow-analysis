@@ -1,0 +1,18 @@
+# Python environments
+.venv*/
+__pycache__/
+
+# Data (re-create with scripts/01_download.py onwards)
+data/raw/
+data/processed/
+powerbi/data/
+
+# Power BI temp and old copies
+*.pbix.bak
+powerbi/strom_overflows.pbix
+
+# Duplicates / scratch
+/director_briefing.md
+docs/raw_file_inspection.txt
+docs/images/_dashboard.pdf
+github_upload/
