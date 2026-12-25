@@ -1,0 +1,7 @@
+pandas
+openpyxl
+requests
+tabulate
+pymysql
+sqlalchemy
+pyproj
